@@ -1,0 +1,51 @@
+name: An explanation went wrong
+description: Report an answer that failed to explain something well
+title: "bad explanation: "
+labels: ["bad-explanation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. The most useful report is the exact request,
+        the exact answer, and the first sentence where you got lost.
+
+  - type: input
+    id: skill
+    attributes:
+      label: Which skill was loaded?
+      placeholder: explain-deeply / explain-quickly / not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: request
+    attributes:
+      label: What did you ask?
+      placeholder: The exact prompt you sent.
+    validations:
+      required: true
+
+  - type: textarea
+    id: answer
+    attributes:
+      label: What did it answer?
+      description: Paste the answer, or the part that failed. Long is fine.
+      render: markdown
+    validations:
+      required: true
+
+  - type: textarea
+    id: where
+    attributes:
+      label: Where did it lose you?
+      description: Quote the sentence. Say what you had to look up, or what you still could not do afterwards.
+    validations:
+      required: true
+
+  - type: input
+    id: harness
+    attributes:
+      label: Agent and model
+      placeholder: Claude Code + Sonnet 4.6, Codex CLI + GPT-5, OpenCode + ...
+    validations:
+      required: false

@@ -1,0 +1,41 @@
+name: Propose a change to a skill
+description: A new explanation move, a wording fix, or a new harness
+title: ""
+labels: ["improvement"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of change is this?
+      options:
+        - New explanation move
+        - Wording or rule fix
+        - New harness support
+        - Documentation
+        - Something else
+    validations:
+      required: true
+
+  - type: textarea
+    id: failure
+    attributes:
+      label: What fails today?
+      description: Show the request and the answer, or the rule that produces the wrong result. A change without a failing case is a guess.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What should change?
+      description: The smallest change that fixes the case above.
+    validations:
+      required: true
+
+  - type: textarea
+    id: test
+    attributes:
+      label: How would we know it worked?
+      description: The scenario you would re-run, and what a passing answer looks like.
+    validations:
+      required: false
