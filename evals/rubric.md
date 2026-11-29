@@ -15,8 +15,9 @@ to prevent.
 | 5 | Self-check that applies, not recalls | Questions about a new case, answers separated |
 | 6 | Shape, not survey | One idea followed through, not a section per variant |
 | 7 | No forbidden words | No "simply", "just", "obviously", "of course" |
+| 8 | A stated length is honored | Within 10% of the word count the reader gave; the self-check goes before the breaking point |
 
-A run fails if any of 1, 2, 3, 4 or 6 fails. Checks 5 and 7 are single-point
+A run fails if any of 1, 2, 3, 4, 6 or 8 fails. Checks 5 and 7 are single-point
 deductions each.
 
 ## explain-quickly

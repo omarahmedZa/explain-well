@@ -24,6 +24,7 @@ The first sentence is the answer. A reader who stops there has lost nothing. Eve
 - **Name uncertainty plainly.** "I'm not sure", "that changed in v3", "this is contested". Hedging adverbs like "arguably" and "generally" hide uncertainty instead of marking it.
 - **Stop after layer 3.** No summary, no "hope that helps", no offer to go deeper. The reader knows how to ask.
 - **Define inline, in parentheses, in plain words.** A quick answer still cannot rest on an unexplained noun.
+- **Before sending, scan the draft for terms a non-specialist would not know** — planner, selectivity, idempotent, backpressure — and gloss or cut every one. A term the argument depends on is not allowed to pass undefined.
 - **Escalate rather than truncate.** If layer 2 cannot hold the reason, say in one line why it doesn't fit, then give the full treatment. A fast answer that is wrong costs the reader more than a slow one.
 
 ## Worked example

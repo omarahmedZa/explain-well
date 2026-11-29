@@ -54,7 +54,7 @@ Read their phrasing. "What's a vtable" and "why is my virtual call slower than a
 
 As long as the idea needs and no longer. No padding, no "in conclusion", no summary of what you just said.
 
-If the reader asks for a length, keep the spine and compress: shorten the build-up, cut the example to one step, drop the extra moves. Never drop "where it breaks".
+If the reader gives a length, it is a hard limit, not a target. Draft, count the words, and cut until it fits — shorten the build-up first, then the example, then the answers. Keep the two-sentence idea and "where it breaks"; at very short lengths drop the self-check before you drop the breaking point. Never hand back a 200-word answer to a 150-word request.
 
 If the topic is really three ideas, say so in one line and explain the one they asked about. A survey is a different job.
 
